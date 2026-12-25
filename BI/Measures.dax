@@ -1,0 +1,17 @@
+Order Count = COUNTROWS(Orders)
+
+Net Sales = SUM(Orders[NetSales])
+
+Gross Profit = SUM(Orders[GrossProfit])
+
+Gross Margin = DIVIDE([Gross Profit], [Net Sales])
+
+Refunds = SUM(Orders[Refund])
+
+Returned Orders = SUM(Orders[Returned])
+
+Return Rate = DIVIDE([Returned Orders], [Order Count])
+
+Sales Last Year = VAR Y = SELECTEDVALUE(Orders[Year]) RETURN IF(NOT ISBLANK(Y), CALCULATE([Net Sales], REMOVEFILTERS(Orders[Year]), Orders[Year] = Y - 1))
+
+Sales Growth = IF(NOT ISBLANK([Sales Last Year]), DIVIDE([Net Sales] - [Sales Last Year], [Sales Last Year]))
