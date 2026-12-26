@@ -2,6 +2,8 @@
 
 # ✧ G L O S S E R A
 
+[![Live Demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B64F77?style=for-the-badge)](https://glossera.vercel.app/)
+
 *Beauty Retail Intelligence*
 
 ### 5,925 orders. Two years of data. One business story.
